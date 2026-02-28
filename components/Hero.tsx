@@ -133,7 +133,7 @@ export default function Hero() {
           {/* CAR */}
           <div
             ref={carRef}
-            className="absolute bottom-74 left-[-17vw] w-[280px] md:w-[420px] z-40 will-change-transform"
+            className="absolute bottom-66 left-[-17vw] w-[280px] md:w-[420px] z-40 will-change-transform"
           >
             <img src="/car.png" alt="Car" className="w-full h-auto" />
           </div>
